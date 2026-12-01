@@ -80,7 +80,7 @@
         <article class="card tilt reveal" data-goto="texto" tabindex="0" role="button" aria-label="Ir para a aba Texto de Boas-Vindas">
           <div class="card-emoji" aria-hidden="true">💌</div>
           <h3>Texto de Boas-Vindas</h3>
-          <p>Uma mensagem especial para você, estudante do primeiro ano, com dicas valiosas para começar o ano com o pé direito.</p>
+          <p>Uma mensagem especial para você, estudante do primeiro ano, organizada em 2 temas — com dicas valiosas para começar o ano com o pé direito.</p>
           <span class="card-link">Explorar →</span>
         </article>
 
@@ -114,21 +114,38 @@
         </div>
       </div>
 
-      <!-- Parágrafo 1 -->
-      <article class="prose-block reveal">
-        <span class="block-badge">👋 Olá!</span>
-        <p>
-          Olá, querido estudante do primeiro ano da <strong>ETEC Sebrae</strong>! Sabemos que você deve
-          estar com muitas expectativas e ansioso para este ano, pensando em como vão ser as aulas e os
-          professores. Por isso, viemos falar sobre uma matéria muito importante que você terá:
-          <strong>Projeto de Tecnologia de Informação e Comunicação (PTIC)</strong>.
-        </p>
-      </article>
+      <p class="theme-intro reveal">Este texto está organizado em <strong>2 temas</strong> — clique para navegar:</p>
+      <div class="theme-nav reveal">
+        <button class="theme-chip" data-theme="tema-1" type="button">
+          <span class="chip-num" aria-hidden="true">1</span> A sua matéria: PTIC
+        </button>
+        <button class="theme-chip warm" data-theme="tema-2" type="button">
+          <span class="chip-num" aria-hidden="true">2</span> Dicas &amp; energia positiva
+        </button>
+      </div>
 
-      <!-- Parágrafo 2 + cartões das ferramentas -->
-      <section class="learn-section">
-        <h2 class="section-title reveal">🧰 O que você vai aprender nesta disciplina</h2>
+      <!-- ========== TEMA 1: A SUA MATÉRIA — PTIC ========== -->
+      <section class="theme theme-1" id="tema-1" aria-labelledby="tema-1-titulo">
+        <header class="theme-head reveal">
+          <span class="theme-num" aria-hidden="true">1</span>
+          <div>
+            <h2 id="tema-1-titulo">A sua matéria: PTIC</h2>
+            <p>Projeto de Tecnologia de Informação e Comunicação — o que você vai aprender</p>
+          </div>
+        </header>
+
         <article class="prose-block reveal">
+          <span class="block-badge">👋 Olá!</span>
+          <p>
+            Olá, querido estudante do primeiro ano da <strong>ETEC Sebrae</strong>! Sabemos que você deve
+            estar com muitas expectativas e ansioso para este ano, pensando em como vão ser as aulas e os
+            professores. Por isso, viemos falar sobre uma matéria muito importante que você terá:
+            <strong>Projeto de Tecnologia de Informação e Comunicação (PTIC)</strong>.
+          </p>
+        </article>
+
+        <article class="prose-block reveal">
+          <span class="block-badge">📚 Na prática</span>
           <p>
             Nesta disciplina, você vai aprender a dominar ferramentas essenciais para o seu futuro, como o
             <strong>Word</strong>, aprendendo a formatar documentos nas <strong>normas da ABNT</strong>, e o
@@ -137,6 +154,7 @@
           </p>
         </article>
 
+        <p class="cards-caption reveal">🧰 Ferramentas e habilidades que você vai dominar:</p>
         <div class="cards-grid four">
           <article class="card small tilt reveal">
             <div class="card-emoji" aria-hidden="true">📄</div>
@@ -161,10 +179,18 @@
         </div>
       </section>
 
-      <!-- Parágrafo 3 + dicas interativas (cartões que giram) -->
-      <section class="tips-section">
-        <h2 class="section-title reveal">💡 Dicas para começar com o pé direito</h2>
+      <!-- ========== TEMA 2: DICAS & ENERGIA POSITIVA ========== -->
+      <section class="theme theme-2" id="tema-2" aria-labelledby="tema-2-titulo">
+        <header class="theme-head reveal">
+          <span class="theme-num" aria-hidden="true">2</span>
+          <div>
+            <h2 id="tema-2-titulo">Dicas &amp; energia positiva</h2>
+            <p>Conselhos para começar o ano com o pé direito — e uma mensagem especial para você</p>
+          </div>
+        </header>
+
         <article class="prose-block reveal">
+          <span class="block-badge">💡 Dicas importantes</span>
           <p>
             Para ajudar você a começar com o pé direito, vale a pena seguir algumas dicas importantes:
             organize seu tempo desde o início, pois o ritmo do ensino médio técnico é mais dinâmico; pratique
@@ -172,8 +198,8 @@
             trocar ideias com seus colegas.
           </p>
         </article>
-        <p class="tips-hint reveal">👆 Clique nos cartões para girá-los!</p>
 
+        <p class="tips-hint reveal">👆 Clique nos cartões para girá-los!</p>
         <div class="tips">
           <button class="tip tilt reveal" aria-expanded="false">
             <span class="tip-inner">
@@ -214,30 +240,30 @@
             </span>
           </button>
         </div>
-      </section>
 
-      <!-- Parágrafo 4 + citação -->
-      <section class="closing">
-        <figure class="closing-figure reveal">
-          <img src="images/educacao-mundo.jpg" alt="Ilustração de um estudante abrindo um livro brilhante do qual saem estrelas, um foguete e o planeta Terra" />
-        </figure>
+        <div class="closing">
+          <figure class="closing-figure reveal">
+            <img src="images/educacao-mundo.jpg" alt="Ilustração de um estudante abrindo um livro brilhante do qual saem estrelas, um foguete e o planeta Terra" />
+          </figure>
 
-        <article class="prose-block reveal">
-          <p>Para fechar com energia positiva, lembre-se sempre:</p>
-        </article>
+          <article class="prose-block reveal">
+            <span class="block-badge">🌟 Mensagem especial</span>
+            <p>Para fechar com energia positiva, lembre-se sempre:</p>
+          </article>
 
-        <blockquote class="quote reveal">
-          <span class="quote-mark" aria-hidden="true">“</span>
-          A educação é a arma mais poderosa que você pode usar para mudar o mundo.
-          <span class="quote-mark" aria-hidden="true">”</span>
-        </blockquote>
+          <blockquote class="quote reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            A educação é a arma mais poderosa que você pode usar para mudar o mundo.
+            <span class="quote-mark" aria-hidden="true">”</span>
+          </blockquote>
 
-        <div class="closing-msg reveal">
-          <p>
-            🎉 Desejamos um <strong>excelente ano letivo</strong> e <strong>muito sucesso</strong>
-            na sua jornada na ETEC!
-          </p>
-          <button class="btn btn-primary btn-big" id="btn-celebrar">🎊 Comemorar!</button>
+          <div class="closing-msg reveal">
+            <p>
+              🎉 Desejamos um <strong>excelente ano letivo</strong> e <strong>muito sucesso</strong>
+              na sua jornada na ETEC!
+            </p>
+            <button class="btn btn-primary btn-big" id="btn-celebrar">🎊 Comemorar!</button>
+          </div>
         </div>
       </section>
     </section>
