@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boas-Vindas • ETEC Sebrae — 1º Ano</title>
+  <meta name="description" content="Site de boas-vindas dos estudantes do primeiro ano da ETEC Sebrae, com texto de boas-vindas e pesquisa sobre Inteligência Artificial." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progresso de leitura -->
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- Formas decorativas flutuantes (parallax) -->
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape s1"><i></i></span>
+    <span class="shape s2"><i></i></span>
+    <span class="shape s3"><i></i></span>
+    <span class="shape s4"><i></i></span>
+    <span class="shape s5"><i></i></span>
+    <span class="shape s6"><i></i></span>
+  </div>
+
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="site-header">
+    <div class="logo" id="logo" title="Clique aqui! 🎉">
+      <span class="logo-icon">🎓</span>
+      <div class="logo-text">
+        <strong>ETEC Sebrae</strong>
+        <small>1º Ano • Ensino Médio Técnico</small>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Abas do site">
+      <span class="tab-indicator" aria-hidden="true"></span>
+      <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-boas-vindas" data-tab="boas-vindas">
+        <span class="tab-emoji" aria-hidden="true">👋</span> Boas-Vindas
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-texto" data-tab="texto">
+        <span class="tab-emoji" aria-hidden="true">💌</span> Texto de Boas-Vindas
+      </button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-ia" data-tab="ia">
+        <span class="tab-emoji" aria-hidden="true">🤖</span> Pesquisa sobre IA
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== ABA 1: BOAS-VINDAS ==================== -->
+    <section class="tab-panel active" id="panel-boas-vindas" role="tabpanel" aria-labelledby="tab-boas-vindas">
+
+      <div class="hero">
+        <div class="hero-text">
+          <p class="hero-kicker reveal">Escola Técnica do Estado de São Paulo</p>
+          <h1 class="hero-title">
+            <span id="typed"></span><span class="cursor" aria-hidden="true">|</span>
+          </h1>
+          <p class="hero-subtitle reveal">
+            Seja muito bem-vindo(a) ao <strong>primeiro ano da ETEC Sebrae</strong>!
+            Uma nova etapa começa agora — cheia de descobertas, amizades e muito aprendizado.
+            Explore as abas acima e venha com a gente! 🚀
+          </p>
+          <div class="hero-actions reveal">
+            <button class="btn btn-primary" data-goto="texto">💌 Ler o texto de boas-vindas</button>
+            <button class="btn btn-ghost" data-goto="ia">🤖 Ver pesquisa sobre IA</button>
+          </div>
+        </div>
+        <figure class="hero-figure reveal">
+          <img src="images/hero-boas-vindas.jpg" alt="Ilustração de estudantes felizes com mochilas e notebooks chegando a uma escola técnica" />
+        </figure>
+      </div>
+
+      <h2 class="section-title reveal">O que você vai encontrar por aqui ✨</h2>
+      <div class="cards-grid">
+        <article class="card tilt reveal" data-goto="texto" tabindex="0" role="button" aria-label="Ir para a aba Texto de Boas-Vindas">
+          <div class="card-emoji" aria-hidden="true">💌</div>
+          <h3>Texto de Boas-Vindas</h3>
+          <p>Uma mensagem especial para você, estudante do primeiro ano, com dicas valiosas para começar o ano com o pé direito.</p>
+          <span class="card-link">Explorar →</span>
+        </article>
+
+        <article class="card tilt reveal" data-goto="ia" tabindex="0" role="button" aria-label="Ir para a aba Pesquisa sobre IA">
+          <div class="card-emoji" aria-hidden="true">🤖</div>
+          <h3>Pesquisa sobre IA</h3>
+          <p>Espaço reservado para a pesquisa sobre Inteligência Artificial — em breve, o conteúdo completo estará aqui.</p>
+          <span class="card-link">Explorar →</span>
+        </article>
+
+        <article class="card tilt reveal" data-goto="rodape-info" tabindex="0" role="button" aria-label="Ver os créditos de Inteligência Artificial no rodapé">
+          <div class="card-emoji" aria-hidden="true">⚡</div>
+          <h3>Tecnologia &amp; IA</h3>
+          <p>Este projeto foi construído com apoio de Inteligência Artificial. Confira os créditos no rodapé da página.</p>
+          <span class="card-link">Ver rodapé ↓</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== ABA 2: TEXTO DE BOAS-VINDAS ==================== -->
+    <section class="tab-panel" id="panel-texto" role="tabpanel" aria-labelledby="tab-texto">
+
+      <div class="panel-head reveal">
+        <figure class="panel-figure">
+          <img src="images/aula-ptic.jpg" alt="Ilustração de um notebook com planilha e documentos, cercado por engrenagens e lâmpada, representando a aula de PTIC" />
+        </figure>
+        <div class="panel-head-text">
+          <p class="hero-kicker">Mensagem especial</p>
+          <h1 class="panel-title">Texto de Boas-Vindas</h1>
+          <p class="panel-subtitle">Para os estudantes do primeiro ano da ETEC Sebrae 💙</p>
+        </div>
+      </div>
+
+      <!-- Parágrafo 1 -->
+      <article class="prose-block reveal">
+        <span class="block-badge">👋 Olá!</span>
+        <p>
+          Olá, querido estudante do primeiro ano da <strong>ETEC Sebrae</strong>! Sabemos que você deve
+          estar com muitas expectativas e ansioso para este ano, pensando em como vão ser as aulas e os
+          professores. Por isso, viemos falar sobre uma matéria muito importante que você terá:
+          <strong>Projeto de Tecnologia de Informação e Comunicação (PTIC)</strong>.
+        </p>
+      </article>
+
+      <!-- Parágrafo 2 + cartões das ferramentas -->
+      <section class="learn-section">
+        <h2 class="section-title reveal">🧰 O que você vai aprender nesta disciplina</h2>
+        <article class="prose-block reveal">
+          <p>
+            Nesta disciplina, você vai aprender a dominar ferramentas essenciais para o seu futuro, como o
+            <strong>Word</strong>, aprendendo a formatar documentos nas <strong>normas da ABNT</strong>, e o
+            <strong>Excel</strong>, para montar e organizar planilhas. Além disso, trabalharemos a elaboração de
+            <strong>relatórios profissionais</strong> e os fundamentos do <strong>pensamento computacional</strong>.
+          </p>
+        </article>
+
+        <div class="cards-grid four">
+          <article class="card small tilt reveal">
+            <div class="card-emoji" aria-hidden="true">📄</div>
+            <h3>Word &amp; ABNT</h3>
+            <p>Formatação de documentos nas normas da ABNT.</p>
+          </article>
+          <article class="card small tilt reveal">
+            <div class="card-emoji" aria-hidden="true">📊</div>
+            <h3>Excel</h3>
+            <p>Montar e organizar planilhas.</p>
+          </article>
+          <article class="card small tilt reveal">
+            <div class="card-emoji" aria-hidden="true">📑</div>
+            <h3>Relatórios</h3>
+            <p>Elaboração de relatórios profissionais.</p>
+          </article>
+          <article class="card small tilt reveal">
+            <div class="card-emoji" aria-hidden="true">🧠</div>
+            <h3>Pensamento Computacional</h3>
+            <p>Fundamentos do pensamento computacional.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Parágrafo 3 + dicas interativas (cartões que giram) -->
+      <section class="tips-section">
+        <h2 class="section-title reveal">💡 Dicas para começar com o pé direito</h2>
+        <article class="prose-block reveal">
+          <p>
+            Para ajudar você a começar com o pé direito, vale a pena seguir algumas dicas importantes:
+            organize seu tempo desde o início, pois o ritmo do ensino médio técnico é mais dinâmico; pratique
+            bastante as ferramentas tecnológicas sem medo de errar; e aproveite o trabalho em equipe para
+            trocar ideias com seus colegas.
+          </p>
+        </article>
+        <p class="tips-hint reveal">👆 Clique nos cartões para girá-los!</p>
+
+        <div class="tips">
+          <button class="tip tilt reveal" aria-expanded="false">
+            <span class="tip-inner">
+              <span class="tip-face tip-front">
+                <span class="tip-icon" aria-hidden="true">⏰</span>
+                <span class="tip-title">Organize seu tempo</span>
+                <span class="tip-hint">clique para girar ↻</span>
+              </span>
+              <span class="tip-face tip-back">
+                <span class="tip-back-text">Organize seu tempo desde o início, pois o ritmo do ensino médio técnico é mais dinâmico.</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="tip tilt reveal" aria-expanded="false">
+            <span class="tip-inner">
+              <span class="tip-face tip-front">
+                <span class="tip-icon" aria-hidden="true">🖱️</span>
+                <span class="tip-title">Pratique sem medo</span>
+                <span class="tip-hint">clique para girar ↻</span>
+              </span>
+              <span class="tip-face tip-back">
+                <span class="tip-back-text">Pratique bastante as ferramentas tecnológicas sem medo de errar.</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="tip tilt reveal" aria-expanded="false">
+            <span class="tip-inner">
+              <span class="tip-face tip-front">
+                <span class="tip-icon" aria-hidden="true">🤝</span>
+                <span class="tip-title">Trabalho em equipe</span>
+                <span class="tip-hint">clique para girar ↻</span>
+              </span>
+              <span class="tip-face tip-back">
+                <span class="tip-back-text">Aproveite o trabalho em equipe para trocar ideias com seus colegas.</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Parágrafo 4 + citação -->
+      <section class="closing">
+        <figure class="closing-figure reveal">
+          <img src="images/educacao-mundo.jpg" alt="Ilustração de um estudante abrindo um livro brilhante do qual saem estrelas, um foguete e o planeta Terra" />
+        </figure>
+
+        <article class="prose-block reveal">
+          <p>Para fechar com energia positiva, lembre-se sempre:</p>
+        </article>
+
+        <blockquote class="quote reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          A educação é a arma mais poderosa que você pode usar para mudar o mundo.
+          <span class="quote-mark" aria-hidden="true">”</span>
+        </blockquote>
+
+        <div class="closing-msg reveal">
+          <p>
+            🎉 Desejamos um <strong>excelente ano letivo</strong> e <strong>muito sucesso</strong>
+            na sua jornada na ETEC!
+          </p>
+          <button class="btn btn-primary btn-big" id="btn-celebrar">🎊 Comemorar!</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== ABA 3: PESQUISA SOBRE IA ==================== -->
+    <section class="tab-panel" id="panel-ia" role="tabpanel" aria-labelledby="tab-ia">
+
+      <div class="panel-head reveal">
+        <figure class="panel-figure">
+          <img src="images/pesquisa-ia.jpg" alt="Ilustração de um robô amigável e um estudante usando um notebook, com balões de conversa e rede neural flutuando" />
+        </figure>
+        <div class="panel-head-text">
+          <p class="hero-kicker">Espaço reservado</p>
+          <h1 class="panel-title">Pesquisa sobre IA</h1>
+          <p class="panel-subtitle">Inteligência Artificial: descobertas e aprendizado 🤖</p>
+        </div>
+      </div>
+
+      <article class="placeholder reveal">
+        <div class="placeholder-emoji" aria-hidden="true">🚧</div>
+        <h2>Conteúdo em breve…</h2>
+        <p>
+          O texto da pesquisa sobre <strong>Inteligência Artificial</strong> será adicionado nesta aba em
+          breve. Fique de olho! 👀
+        </p>
+        <div class="placeholder-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ==================== RODAPÉ: IAs UTILIZADAS ==================== -->
+  <footer class="site-footer" id="rodape-info">
+    <div class="footer-inner">
+      <h2 class="footer-title reveal">⚡ IAs utilizadas neste projeto</h2>
+
+      <div class="ai-badges">
+        <div class="ai-badge reveal">
+          <span class="ai-logo ai-arena" aria-hidden="true">A</span>
+          <div class="ai-badge-text">
+            <strong>Arena.IA</strong>
+            <small>Inteligência Artificial utilizada na criação deste site</small>
+          </div>
+        </div>
+
+        <div class="ai-badge reveal">
+          <span class="ai-logo ai-gemini" aria-hidden="true">✦</span>
+          <div class="ai-badge-text">
+            <strong>Gemini</strong>
+            <small>Inteligência Artificial utilizada na criação deste site</small>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-note reveal">
+        📝 Em breve: o texto completo sobre as IAs utilizadas será adicionado nesta seção.
+      </p>
+      <p class="footer-copy">
+        Site de Boas-Vindas • ETEC Sebrae — 1º Ano do Ensino Médio Técnico • 2026
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
