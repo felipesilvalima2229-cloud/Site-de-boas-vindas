@@ -110,14 +110,6 @@
     }
   });
 
-  /* ---------------- Navegação interna (2 temas da aba 2) ---------------- */
-  document.querySelectorAll(".theme-chip").forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      const el = document.getElementById(chip.dataset.theme);
-      if (el) el.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "start" });
-    });
-  });
-
   /* ---------------- Barra de progresso + reveal no scroll ---------------- */
   const progress = document.getElementById("progress-bar");
   let ticking = false;

@@ -2,12 +2,6 @@
 
 ## Aba 2 — Texto de Boas-Vindas (RECEBIDO e publicado no site ✅)
 
-**Organização no site (a pedido do usuário, "dividido em 2 temas"):**
-- **Tema 1 — "A sua matéria: PTIC"** (identidade visual índigo/roxo): parágrafos 1 e 2 + cartões das ferramentas (Word & ABNT, Excel, Relatórios, Pensamento Computacional).
-- **Tema 2 — "Dicas & energia positiva"** (identidade visual âmbar/coral): parágrafo 3 + cartões que giram + parágrafo 4 com a citação e a mensagem final.
-- Navegação interna com 2 botões (chips) que rolam suavemente até cada tema.
-- Nenhum texto foi alterado ou removido — tudo permanece na íntegra (verificado automaticamente).
-
 > Olá, querido estudante do primeiro ano da ETEC Sebrae! Sabemos que você deve estar com muitas expectativas e ansioso para este ano, pensando em como vão ser as aulas e os professores. Por isso, viemos falar sobre uma matéria muito importante que você terá: Projeto de Tecnologia de Informação e Comunicação (PTIC).
 >
 > Nesta disciplina, você vai aprender a dominar ferramentas essenciais para o seu futuro, como o Word, aprendendo a formatar documentos nas normas da ABNT, e o Excel, para montar e organizar planilhas. Além disso, trabalharemos a elaboração de relatórios profissionais e os fundamentos do pensamento computacional.
