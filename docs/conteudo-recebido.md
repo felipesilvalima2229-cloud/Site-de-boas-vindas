@@ -29,7 +29,13 @@
 
 > A IA generativa aprende padrões estatísticos e semânticos em grandes bases de dados para gerar novos exemplos coerentes passo a passo, convertendo entradas em representações numéricas (*tokens* e *embeddings*) e decodificando saídas no espaço latente. Em textos e códigos, arquiteturas *Transformer* usam mecanismos de atenção para prever o próximo *token* com base no contexto; em imagens e vídeos, modelos de difusão partem de ruído e aplicam etapas sucessivas de refinamento guiadas pelo *prompt*; já em áudio e música, modelam espectrogramas, *tokens* acústicos ou ondas sonoras. Ferramentas atuais — que incluem assistentes conversacionais, plataformas multimídia, copilotos de desenvolvimento e modelos voltados a código e agentes como DeepSeek V4.1 Flash e Kimi K3 — trazem ganhos expressivos de produtividade, redução de barreiras criativas e técnicas e personalização em escala. Ao mesmo tempo, impõem limitações e riscos relevantes, como alucinações, falhas em códigos, vieses dos dados, desatualização e preocupações com privacidade e propriedade intelectual, o que exige uso ético e responsável com supervisão humana (*human-in-the-loop*), proteção de dados sensíveis, transparência e prevenção contra abusos.
 
-## Rodapé — Texto sobre as IAs utilizadas (AGUARDANDO envio ⏳)
+## Rodapé — Texto sobre as IAs utilizadas (RECEBIDO e publicado no site ✅)
 
-- IAs citadas: **Arena.IA** e **Gemini** (badges já publicados no rodapé).
-- Texto definitivo será adicionado quando o usuário enviar.
+**Texto oficial (como enviado pelo usuário):**
+> Neste trabalho usei Arena.IA e Gemini versão 25 e 4 para a produção do site, e para conferir e arrumar o texto, para o começõ e o final do trabalho, conferi analisando para ver se os dados estavam certos, no período de2020 até 2026.
+
+**Ajustes aplicados na publicação (somente correções ortográficas óbvias, comunicadas ao usuário):**
+- "começõ e" → "começo e"
+- "de2020" → "de 2020"
+
+**Publicado no site:** cartão "📜 Declaração de uso de Inteligência Artificial" no rodapé + badges atualizados (Arena.IA e Gemini versão 25 e 4 — produção do site e conferência de textos).

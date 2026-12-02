@@ -679,9 +679,25 @@ main {
 .ai-badge-text strong { font-family: "Poppins", sans-serif; font-size: 1.05rem; color: #fff; }
 .ai-badge-text small { color: #c7c4ee; font-size: 0.8rem; font-weight: 600; }
 
-.footer-note {
-  font-size: 0.92rem; color: #c7c4ee; font-style: italic;
-  margin-bottom: 22px;
+.footer-statement {
+  max-width: 780px; margin: 0 auto 26px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 5px solid var(--amber);
+  border-radius: 18px;
+  padding: 22px 26px;
+  text-align: left;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.footer-statement:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.1); }
+.footer-statement-label {
+  font-weight: 800; font-size: 0.76rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--amber); margin-bottom: 10px;
+}
+.footer-statement-text {
+  color: #e7e5ff; font-size: 0.98rem; font-style: italic; line-height: 1.75;
 }
 .footer-copy {
   font-size: 0.82rem; color: #a5a1d6;

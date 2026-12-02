@@ -19,4 +19,4 @@
 - [x] Site construído (HTML/CSS/JS) com as 3 abas, ilustrações geradas e interatividade.
 - [x] Texto da aba 2 (texto de boas-vindas) — RECEBIDO e publicado (ver `docs/conteudo-recebido.md`).
 - [x] Texto da aba 3 (pesquisa sobre IA) — RECEBIDO e publicado em 2 temas (ver `docs/conteudo-recebido.md`).
-- [ ] Texto do rodapé (IAs utilizadas: Arena.IA e Gemini) — aguardando o usuário enviar.
+- [x] Texto do rodapé (IAs utilizadas: Arena.IA e Gemini) — RECEBIDO e publicado (ver `docs/conteudo-recebido.md`).
